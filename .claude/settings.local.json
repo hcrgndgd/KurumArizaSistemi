@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(tree -L 4 -I 'target|.idea' C:\\\\\\\\Users\\\\\\\\HacerGndgd\\\\\\\\Downloads\\\\\\\\KurumArizaSistemi)"
+    ]
+  }
+}
